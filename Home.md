@@ -101,3 +101,25 @@ Number of EPOCHS used : 250 (model is trained in batches of 310)
 Model uses 2 convolutional layers with Tan Hyperbolic acting as our Activator, followed by Max pooling the output.
 The resulting output is flattened after applying Dropout, before being fed to a fully connected neural layer.
 This neural layer feeds the output to the final neural layer of classification classes size, using Softplus as activator.
+
+    ### HOW TO USE DATA CONVERSION SCRIPTS:
+
+## For data reduction we have **three main scripts**.: 
+
+# **STEP 1:**
+First script is : _**1_datToCSVCoverter**_, 
+This script is used to convert the data contained in the .dat files to Comma Separated Value (csv) file. 
+**Input file:** _.dat file_
+**Output file:** _.csv file_
+
+# **STEP 2:**
+Second script is : _**2_Property**_
+This script is used to extract the 9 properties as mentioned above (_Mean, Median, Max, Min, Standard Deviation, Variance, Range, Skewness, Kurtosis_) from the .csv file created as the first file output.
+**Input file:** _.csv file_
+**Output file:** _.csv file_
+
+# **STEP 3:**
+Third script is : _**3_PropMerger**_
+This script is used to merge the extracted properties in the above step with the properties which are extracted by taking these above properties as the base dataset (properties of properties dataset).
+**Input file:** _.csv file_
+**Output file:** _.csv file_
