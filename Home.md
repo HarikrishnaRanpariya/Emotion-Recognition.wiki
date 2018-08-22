@@ -109,17 +109,17 @@ This neural layer feeds the output to the final neural layer of classification c
 ### **STEP 1:**
 First script is : _**1_datToCSVCoverter**_, 
 This script is used to convert the data contained in the .dat files to Comma Separated Value (csv) file. 
-**Input file:** _.dat file_
+**Input file:** _.dat file_,
 **Output file:** _.csv file_
 
 ### **STEP 2:**
-Second script is : _**2_Property**_
+Second script is : _**2_Property**_,
 This script is used to extract the 9 properties as mentioned above (_Mean, Median, Max, Min, Standard Deviation, Variance, Range, Skewness, Kurtosis_) from the .csv file created as the first file output.
-**Input file:** _.csv file_
+**Input file:** _.csv file_,
 **Output file:** _.csv file_
 
 ### **STEP 3:**
-Third script is : _**3_PropMerger**_
+Third script is : _**3_PropMerger**_,
 This script is used to merge the extracted properties in the above step with the properties which are extracted by taking these above properties as the base dataset (properties of properties dataset).
-**Input file:** _.csv file_
+**Input file:** _.csv file_,
 **Output file:** _.csv file_
